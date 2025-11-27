@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Upload Video</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8f8f8;
+      padding: 30px;
+    }
+    .container {
+      max-width: 600px;
+      margin: auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      margin-top: 0;
+      text-align: center;
+    }
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+    input[type="text"], textarea, input[type="file"] {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+    textarea {
+      resize: vertical;
+      height: 100px;
+    }
+    .visibility {
+      margin-top: 10px;
+    }
+    .btn-upload {
+      margin-top: 20px;
+      width: 100%;
+      padding: 12px;
+      background: #ff0000;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .btn-upload:hover {
+      background: #cc0000;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>อัปโหลดวิดีโอ</h2>
+
+    <label>ชื่อคลิป</label>
+    <input type="text" placeholder="ใส่ชื่อคลิปของคุณ" />
+
+    <label>Description</label>
+    <textarea placeholder="ใส่คำอธิบายวิดีโอ..."></textarea>
+
+    <label>เลือกไฟล์วิดีโอ</label>
+    <input type="file" accept="video/*" />
+
+    <div class="visibility">
+      <label>ความเป็นส่วนตัว</label>
+      <input type="radio" name="visi" value="public" checked /> Public
+      <input type="radio" name="visi" value="private" style="margin-left:20px;" /> Private
+    </div>
+
+    <button class="btn-upload">Upload</button>
+  </div>
+</body>
+</html>

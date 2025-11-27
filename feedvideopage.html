@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Video Feed</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+        }
+        .navbar {
+            width: 100%;
+            background: white;
+            padding: 15px;
+            position: fixed;
+            top: 0;
+            left: 0;
+            border-bottom: 1px solid #ddd;
+            z-index: 10;
+        }
+        .navbar h1 {
+            margin: 0;
+            font-size: 20px;
+        }
+        .feed-container {
+            margin-top: 80px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            padding: 10px;
+        }
+        .video-card {
+            background: white;
+            border-radius: 12px;
+            padding: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+        }
+        .thumbnail {
+            width: 100%;
+            height: 200px;
+            background: #ccc;
+            border-radius: 10px;
+        }
+        .title {
+            font-size: 18px;
+            font-weight: bold;
+            margin: 10px 0 5px 0;
+        }
+        .description {
+            font-size: 14px;
+            color: #444;
+        }
+        .info {
+            font-size: 13px;
+            color: gray;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <h1>Feed วีดีโอ</h1>
+    </div>
+
+    <div class="feed-container">
+
+        <div class="video-card">
+            <div class="thumbnail"></div>
+            <div class="title">ชื่อคลิปตัวอย่าง 1</div>
+            <div class="description">นี่คือคำอธิบายของคลิปตัวอย่างที่ 1</div>
+            <div class="info">1.2K views • 2 days ago</div>
+        </div>
+
+        <div class="video-card">
+            <div class="thumbnail"></div>
+            <div class="title">ชื่อคลิปตัวอย่าง 2</div>
+            <div class="description">คำอธิบายคลิปที่ 2 แบบสั้น ๆ</div>
+            <div class="info">540 views • 5 hours ago</div>
+        </div>
+
+        <div class="video-card">
+            <div class="thumbnail"></div>
+            <div class="title">ชื่อคลิปตัวอย่าง 3</div>
+            <div class="description">รายละเอียดของคลิปนี้อาจยาวขึ้น เช่น Vlog, Gaming, Review</div>
+            <div class="info">12K views • 1 week ago</div>
+        </div>
+
+    </div>
+</body>
+</html>
